@@ -471,6 +471,16 @@ html, body {
     width: 100% !important;
     object-fit: cover !important;
   }
+  [data-panel="founder"] .about-photo-wrap {
+    max-width: 340px !important;
+    margin: 0 auto !important;
+  }
+  [data-panel="founder"] .about-photo-wrap img {
+    height: auto !important;
+    max-height: none !important;
+    width: 100% !important;
+    object-fit: contain !important;
+  }
   .why-choose-cards-grid {
     grid-template-columns: 1fr !important;
     gap: 14px !important;

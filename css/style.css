@@ -4512,9 +4512,19 @@ textarea.form-input {
   filter: hue-rotate(0deg) saturate(1.15) brightness(1.02);
 }
 
-/* Keep Founder & CEO portrait photo in natural original colors across all theme accents */
+/* Keep Founder & CEO portrait photo in natural original colors & full uncropped aspect ratio */
+[data-panel="founder"] .about-photo-wrap {
+  max-width: 440px;
+  width: 100%;
+  margin: 0 auto;
+}
 [data-panel="founder"] .about-photo-wrap img {
   filter: none !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  display: block;
 }
 
 /* ==========================================================================
