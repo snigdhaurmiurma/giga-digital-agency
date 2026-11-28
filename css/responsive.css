@@ -128,10 +128,6 @@ html, body {
     grid-template-columns: 1fr !important;
     gap: 30px !important;
   }
-  [data-panel="founder"] .about-photo-wrap {
-    height: 400px !important;
-    min-height: 360px !important;
-  }
   .case-study-grid {
     grid-template-columns: 1fr;
     gap: 30px;
@@ -491,9 +487,9 @@ html, body {
     position: static !important;
     inset: auto !important;
     height: auto !important;
-    max-height: 380px !important;
+    max-height: none !important;
     width: 100% !important;
-    object-fit: contain !important;
+    object-fit: cover !important;
   }
   .why-choose-cards-grid {
     grid-template-columns: 1fr !important;

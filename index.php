@@ -510,7 +510,7 @@ require_once __DIR__ . '/includes/header.php';
       <div class="about-panel" data-panel="founder">
         <div class="about-grid-two">
           <div class="about-photo-wrap">
-            <img src="images/team/team-ashikur-rahman.jpg" alt="Engr. Md. Ashikur Rahman — Founder & CEO">
+            <img src="images/team/team-ashikur-rahman-wide.jpg" alt="Engr. Md. Ashikur Rahman — Founder & CEO">
           </div>
           <div>
             <span class="section-tag" style="background:rgba(251,191,36,0.15); color:#fbbf24; border-color:rgba(251,191,36,0.3);">Executive Leadership</span>
