@@ -31,8 +31,8 @@ html, body {
     padding: 6px 3px;
   }
   .site-logo {
-    height: 56px;
-    max-width: 225px;
+    height: 38px;
+    max-width: 195px;
   }
   .header-cta {
     padding: 8px 14px;
@@ -66,8 +66,8 @@ html, body {
     display: flex !important;
   }
   .site-logo {
-    height: 48px;
-    max-width: 195px;
+    height: 36px;
+    max-width: 180px;
   }
   .nav-container {
     height: 72px;
@@ -293,8 +293,8 @@ html, body {
     padding: 0 14px;
   }
   .site-logo {
-    height: 44px;
-    max-width: 180px;
+    height: 32px;
+    max-width: 160px;
   }
   .header-actions {
     gap: 8px;
@@ -784,8 +784,8 @@ html, body {
     margin-right: 0;
   }
   .site-logo {
-    height: 38px;
-    max-width: 155px;
+    height: 28px;
+    max-width: 140px;
   }
   .header-actions {
     gap: 6px;
@@ -903,8 +903,8 @@ html, body {
     gap: 6px;
   }
   .site-logo {
-    height: 34px;
-    max-width: 135px;
+    height: 26px;
+    max-width: 128px;
   }
   .header-actions {
     gap: 4px;

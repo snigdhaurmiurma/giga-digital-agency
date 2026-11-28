@@ -36,8 +36,8 @@ $asset_prefix = isset($is_subpage) && $is_subpage ? '../' : '';
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="<?php echo $asset_prefix; ?>css/style.css?v=5.3">
-  <link rel="stylesheet" href="<?php echo $asset_prefix; ?>css/responsive.css?v=3.0">
+  <link rel="stylesheet" href="<?php echo $asset_prefix; ?>css/style.css?v=5.4">
+  <link rel="stylesheet" href="<?php echo $asset_prefix; ?>css/responsive.css?v=3.1">
 </head>
 <body>
 
@@ -47,7 +47,7 @@ $asset_prefix = isset($is_subpage) && $is_subpage ? '../' : '';
       
       <!-- Clean Official Logo (NO awkward subtitle text) -->
       <a href="<?php echo $asset_prefix; ?>index.php#home" class="site-brand" title="Giga Digital Agency — Home">
-        <img src="<?php echo $asset_prefix; ?>images/resource/logo-1.png" alt="Giga Digital Agency Logo" class="site-logo">
+        <img src="<?php echo $asset_prefix; ?>images/resource/logo-1.png?v=2" alt="Giga Digital Agency Logo" class="site-logo">
       </a>
 
       <!-- Desktop Navigation Menu -->
@@ -232,7 +232,7 @@ $asset_prefix = isset($is_subpage) && $is_subpage ? '../' : '';
   <aside class="mobile-drawer" aria-label="Mobile Navigation Drawer">
     <div>
       <div style="display:flex; justify-content:space-between; align-items:center;">
-        <img src="<?php echo $asset_prefix; ?>images/resource/logo-1.png" alt="Giga Digital Agency" style="height:44px; width:auto;">
+        <img src="<?php echo $asset_prefix; ?>images/resource/logo-1.png?v=2" alt="Giga Digital Agency" style="height:32px; width:auto;">
         <button class="drawer-close" style="font-size:1.8rem; color:var(--text-heading);">&times;</button>
       </div>
       <nav class="drawer-nav-list">

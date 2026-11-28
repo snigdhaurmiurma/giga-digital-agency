@@ -667,7 +667,7 @@ ul, ol {
 }
 .main-header.scrolled .site-logo,
 .main-header.fixed-header .site-logo {
-  height: 54px;
+  height: 38px;
 }
 [data-theme="light"] .main-header {
   background: rgba(255, 255, 255, 0.75);
@@ -686,11 +686,11 @@ ul, ol {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 86px; /* Generous height for prominent big logo */
+  height: 82px; /* Clean universal navbar height */
   gap: 16px;
 }
 
-/* Big Prominent Official Logo with Safe No-Overlap Guardrails */
+/* Official Agency Logo — Universal Crisp Header Scale */
 .site-brand {
   display: inline-flex;
   align-items: center;
@@ -699,13 +699,13 @@ ul, ol {
   margin-right: 12px;
 }
 .site-logo {
-  height: 62px; /* Big, high-visibility, authoritative agency scale */
+  height: 42px; /* Universal standard desktop navbar logo height */
   width: auto;
-  max-width: 250px;
+  max-width: 215px;
   object-fit: contain;
   display: block;
   flex-shrink: 0;
-  transition: transform var(--transition);
+  transition: height var(--transition), transform var(--transition);
 }
 .site-brand:hover .site-logo {
   transform: scale(1.02);
@@ -907,7 +907,7 @@ ul, ol {
 [data-theme="light"] .site-brand .site-logo,
 [data-theme="light"] .logo-link .site-logo,
 [data-theme="light"] .mobile-drawer > div:first-child img {
-  content: url("../images/resource/logo-light.png");
+  content: url("../images/resource/logo-light.png?v=2");
 }
 
 /* Header Action Tools & Spacing */
@@ -1211,7 +1211,7 @@ ul, ol {
   }
 
   .site-logo {
-    height: 48px;
+    height: 36px;
     max-width: 180px;
   }
 
@@ -1226,8 +1226,8 @@ ul, ol {
   }
 
   .site-logo {
-    height: 42px;
-    max-width: 140px;
+    height: 30px;
+    max-width: 150px;
   }
 
   .header-actions {
