@@ -22,6 +22,10 @@
       "dest": "/api/quote.js"
     },
     {
+      "src": "/api/career",
+      "dest": "/api/career.js"
+    },
+    {
       "src": "/(.*)",
       "dest": "/$1"
     }

@@ -197,9 +197,10 @@ $asset_prefix = isset($is_subpage) && $is_subpage ? '../' : '';
         <div>
           &copy; <?php echo date('Y'); ?> Giga Digital Agency. All rights reserved.
         </div>
-        <div style="display:flex; gap:16px;">
-          <a href="<?php echo $asset_prefix; ?>index.php#home" style="color:#64748b;">Privacy Policy</a>
-          <a href="<?php echo $asset_prefix; ?>index.php#home" style="color:#64748b;">Terms of Service</a>
+        <div style="display:flex; gap:16px; flex-wrap:wrap;">
+          <a href="<?php echo $asset_prefix; ?>career.html" style="color:#64748b;">Career</a>
+          <a href="<?php echo $asset_prefix; ?>career.html#privacy" style="color:#64748b;">Privacy Policy</a>
+          <a href="<?php echo $asset_prefix; ?>career.html#terms" style="color:#64748b;">Terms of Service</a>
         </div>
       </div>
 
