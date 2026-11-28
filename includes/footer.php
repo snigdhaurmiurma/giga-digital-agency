@@ -182,6 +182,7 @@ $asset_prefix = isset($is_subpage) && $is_subpage ? '../' : '';
 
         <!-- Col 4: Contact Us -->
         <div>
+          <h4 class="footer-col-title">Our Location</h4>
           <p style="font-size:0.88rem; color:#94a3b8; line-height:1.6; margin-bottom:6px;">
             <strong style="color:#ffffff;">Address:</strong> House # 6/14, Block # A, Lalmatia, Dhaka-1207, Bangladesh
           </p>
