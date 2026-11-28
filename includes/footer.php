@@ -200,7 +200,6 @@ $asset_prefix = isset($is_subpage) && $is_subpage ? '../' : '';
         <div style="display:flex; gap:16px;">
           <a href="<?php echo $asset_prefix; ?>index.php#home" style="color:#64748b;">Privacy Policy</a>
           <a href="<?php echo $asset_prefix; ?>index.php#home" style="color:#64748b;">Terms of Service</a>
-          <a href="<?php echo $asset_prefix; ?>sitemap.xml" style="color:#64748b;">Sitemap</a>
         </div>
       </div>
 
