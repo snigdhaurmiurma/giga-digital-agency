@@ -30,7 +30,8 @@ html, body {
     font-size: 0.86rem;
     padding: 6px 3px;
   }
-  .site-logo {
+  .site-logo,
+  .footer-brand-logo {
     height: 38px;
     max-width: 195px;
   }
@@ -65,7 +66,8 @@ html, body {
   .mobile-toggle {
     display: flex !important;
   }
-  .site-logo {
+  .site-logo,
+  .footer-brand-logo {
     height: 36px;
     max-width: 180px;
   }
@@ -292,7 +294,8 @@ html, body {
     height: 68px;
     padding: 0 14px;
   }
-  .site-logo {
+  .site-logo,
+  .footer-brand-logo {
     height: 32px;
     max-width: 160px;
   }
@@ -783,7 +786,8 @@ html, body {
   .site-brand {
     margin-right: 0;
   }
-  .site-logo {
+  .site-logo,
+  .footer-brand-logo {
     height: 28px;
     max-width: 140px;
   }
@@ -902,7 +906,8 @@ html, body {
     padding: 0 8px;
     gap: 6px;
   }
-  .site-logo {
+  .site-logo,
+  .footer-brand-logo {
     height: 26px;
     max-width: 128px;
   }
