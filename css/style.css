@@ -4550,3 +4550,185 @@ textarea.form-input {
   text-justify: inter-word;
 }
 
+/* ==========================================================================
+   29. COMPANY PROFILE PDF NAVBAR BUTTON & INTERACTIVE VIEW/DOWNLOAD MODAL
+   ========================================================================== */
+.header-profile-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border-radius: var(--radius-full, 999px);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-heading);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1.5px solid var(--accent-primary);
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-decoration: none;
+  transition: background 0.22s ease, color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+}
+.header-profile-btn:hover {
+  background: var(--accent-primary);
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px var(--accent-glow, rgba(34, 197, 94, 0.28));
+}
+[data-theme="light"] .header-profile-btn {
+  color: var(--text-heading);
+  background: rgba(15, 23, 42, 0.03);
+  border-color: var(--accent-primary);
+}
+[data-theme="light"] .header-profile-btn:hover {
+  background: var(--accent-primary);
+  color: #ffffff;
+}
+
+.pdf-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(4, 10, 22, 0.82);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.pdf-modal-backdrop.active {
+  display: flex;
+}
+.pdf-modal-dialog {
+  width: 100%;
+  max-width: 1020px;
+  height: min(88vh, 860px);
+  background: var(--bg-surface, #0f1c32);
+  border: 1px solid var(--border-medium, rgba(255, 255, 255, 0.14));
+  border-radius: 18px;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.pdf-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.1));
+  background: var(--bg-surface-elevated, #15243d);
+  flex-wrap: wrap;
+}
+.pdf-modal-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-heading, #ffffff);
+  font-weight: 800;
+  font-size: 0.98rem;
+}
+.pdf-modal-title-wrap svg {
+  color: var(--accent-primary);
+  flex-shrink: 0;
+}
+.pdf-modal-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.pdf-modal-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid var(--border-medium);
+  color: var(--text-heading);
+  background: transparent;
+  transition: all 0.2s ease;
+}
+.pdf-modal-action-btn:hover {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+.pdf-modal-action-btn.primary {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #ffffff;
+}
+.pdf-modal-action-btn.primary:hover {
+  filter: brightness(1.08);
+  color: #ffffff;
+}
+.pdf-modal-close {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--border-medium);
+  background: transparent;
+  color: var(--text-heading);
+  font-size: 1.35rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+.pdf-modal-close:hover {
+  background: rgba(239, 68, 68, 0.16);
+  border-color: #ef4444;
+  color: #ef4444;
+}
+.pdf-modal-body {
+  flex: 1;
+  background: #1e293b;
+  position: relative;
+  min-height: 0;
+}
+.pdf-modal-frame {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+.pdf-modal-footer {
+  padding: 10px 20px;
+  border-top: 1px solid var(--border-subtle);
+  background: var(--bg-surface-elevated, #15243d);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+@media (max-width: 640px) {
+  .pdf-modal-backdrop {
+    padding: 10px;
+  }
+  .pdf-modal-dialog {
+    height: 86vh;
+    border-radius: 14px;
+  }
+  .pdf-modal-header {
+    padding: 12px 14px;
+  }
+  .pdf-modal-title-wrap {
+    font-size: 0.88rem;
+  }
+  .pdf-modal-action-btn {
+    padding: 7px 11px;
+    font-size: 0.78rem;
+  }
+}
+

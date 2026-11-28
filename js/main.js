@@ -1162,4 +1162,90 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  /* --------------------------------------------------------------------------
+     14. COMPANY PROFILE PDF VIEWER & DOWNLOAD MODAL (Works Across All Pages)
+     -------------------------------------------------------------------------- */
+  const pdfTriggers = document.querySelectorAll('.js-open-profile-pdf');
+  if (pdfTriggers.length > 0) {
+    let pdfModal = document.getElementById('profilePdfModal');
+
+    function ensurePdfModal(pdfUrl) {
+      if (!pdfModal) {
+        pdfModal = document.createElement('div');
+        pdfModal.id = 'profilePdfModal';
+        pdfModal.className = 'pdf-modal-backdrop';
+        pdfModal.setAttribute('role', 'dialog');
+        pdfModal.setAttribute('aria-modal', 'true');
+        pdfModal.setAttribute('aria-label', 'Giga Digital Agency Business Profile PDF');
+        pdfModal.innerHTML = `
+          <div class="pdf-modal-dialog">
+            <div class="pdf-modal-header">
+              <div class="pdf-modal-title-wrap">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span>Giga Digital Agency — Business Profile</span>
+              </div>
+              <div class="pdf-modal-actions">
+                <a class="pdf-modal-action-btn" id="pdfModalOpenTab" href="${pdfUrl}" target="_blank" rel="noopener noreferrer">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  Open Full Tab
+                </a>
+                <a class="pdf-modal-action-btn primary" id="pdfModalDownload" href="${pdfUrl}" download="Giga-Digital-Business-Profile.pdf">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                  Download PDF
+                </a>
+                <button type="button" class="pdf-modal-close" id="pdfModalCloseBtn" aria-label="Close PDF viewer">&times;</button>
+              </div>
+            </div>
+            <div class="pdf-modal-body">
+              <iframe class="pdf-modal-frame" id="pdfModalFrame" src="" title="Giga Digital Agency Business Profile PDF"></iframe>
+            </div>
+            <div class="pdf-modal-footer">
+              <span>Giga Digital Business Profile (PDF)</span>
+              <span>On mobile? Use <strong>Open Full Tab</strong> or <strong>Download PDF</strong> above for native viewing.</span>
+            </div>
+          </div>
+        `;
+        document.body.appendChild(pdfModal);
+
+        const closeModal = () => {
+          pdfModal.classList.remove('active');
+          document.body.style.overflow = '';
+        };
+
+        pdfModal.querySelector('#pdfModalCloseBtn').addEventListener('click', closeModal);
+        pdfModal.addEventListener('click', (e) => {
+          if (e.target === pdfModal) closeModal();
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && pdfModal.classList.contains('active')) closeModal();
+        });
+      }
+
+      const frame = pdfModal.querySelector('#pdfModalFrame');
+      const openTab = pdfModal.querySelector('#pdfModalOpenTab');
+      const dlBtn = pdfModal.querySelector('#pdfModalDownload');
+      if (openTab) openTab.href = pdfUrl;
+      if (dlBtn) dlBtn.href = pdfUrl;
+      if (frame && !frame.getAttribute('src')) {
+        frame.src = pdfUrl + '#view=FitH';
+      }
+    }
+
+    pdfTriggers.forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        const pdfUrl = btn.getAttribute('data-pdf-src') || btn.getAttribute('href');
+        if (!pdfUrl) return;
+        e.preventDefault();
+        // Close mobile drawer if open
+        const drawer = document.querySelector('.mobile-drawer');
+        const overlay = document.querySelector('.mobile-drawer-overlay');
+        if (drawer) drawer.classList.remove('active');
+        if (overlay) overlay.classList.remove('active');
+        ensurePdfModal(pdfUrl);
+        pdfModal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+  }
+
 });

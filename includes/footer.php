@@ -254,6 +254,6 @@ $asset_prefix = isset($is_subpage) && $is_subpage ? '../' : '';
     </div>
   </div>
 
-  <script src="<?php echo $asset_prefix; ?>js/main.js?v=3.3"></script>
+  <script src="<?php echo $asset_prefix; ?>js/main.js?v=3.4"></script>
 </body>
 </html>

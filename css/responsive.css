@@ -35,6 +35,10 @@ html, body {
     height: 38px;
     max-width: 195px;
   }
+  .header-profile-btn {
+    padding: 7px 12px;
+    font-size: 0.82rem;
+  }
   .header-cta {
     padding: 8px 14px;
     font-size: 0.86rem;
@@ -55,6 +59,7 @@ html, body {
   .nav-dropdown,
   .services-mega-dropdown,
   .mega-dropdown-parent,
+  .header-profile-btn,
   .header-cta {
     display: none !important;
     visibility: hidden !important;

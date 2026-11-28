@@ -492,7 +492,16 @@ require_once __DIR__ . '/includes/header.php';
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> <strong>Performance Marketing:</strong> Server-side Meta CAPI tracking, YouTube in-stream ad setups, and Google Search top rankings.</li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> <strong>Enterprise SLAs:</strong> 99.9% uptime monitoring, automated cloud backups, and dedicated account managers.</li>
             </ul>
-            <a href="#contact" class="btn btn-primary">Request Corporate Profile PDF</a>
+            <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center;">
+              <a href="docs/Giga-Digital-Business-Profile.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary js-open-profile-pdf" data-pdf-src="docs/Giga-Digital-Business-Profile.pdf">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                View Business Profile (PDF)
+              </a>
+              <a href="docs/Giga-Digital-Business-Profile.pdf" download="Giga-Digital-Business-Profile.pdf" class="btn btn-secondary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                Download PDF
+              </a>
+            </div>
           </div>
         </div>
       </div>
