@@ -4512,18 +4512,35 @@ textarea.form-input {
   filter: hue-rotate(0deg) saturate(1.15) brightness(1.02);
 }
 
-/* Keep Founder & CEO portrait photo in natural original colors & full uncropped aspect ratio */
+/* Keep Founder & CEO portrait photo in natural original colors & full uncropped aspect ratio inside a full-column card matching the right paragraph height */
+[data-panel="founder"] .about-grid-two {
+  align-items: stretch;
+}
 [data-panel="founder"] .about-photo-wrap {
-  max-width: 440px;
+  position: relative;
   width: 100%;
-  margin: 0 auto;
+  max-width: none;
+  height: 100%;
+  min-height: 430px;
+  margin: 0;
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-medium);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 [data-panel="founder"] .about-photo-wrap img {
+  position: absolute;
+  inset: 0;
   filter: none !important;
   width: 100% !important;
-  height: auto !important;
+  height: 100% !important;
   max-height: none !important;
   object-fit: contain !important;
+  object-position: center center !important;
   display: block;
 }
 

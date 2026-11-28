@@ -509,8 +509,8 @@ require_once __DIR__ . '/includes/header.php';
       <!-- PANEL 3: Founder & CEO -->
       <div class="about-panel" data-panel="founder">
         <div class="about-grid-two">
-          <div class="about-photo-wrap" style="text-align:center;">
-            <img src="images/team/team-1-1.jpg" alt="Engr. Md. Ashikur Rahman — Founder & CEO" style="width:100%; height:auto; object-fit:contain; display:block;">
+          <div class="about-photo-wrap">
+            <img src="images/team/team-ashikur-rahman.jpg" alt="Engr. Md. Ashikur Rahman — Founder & CEO">
           </div>
           <div>
             <span class="section-tag" style="background:rgba(251,191,36,0.15); color:#fbbf24; border-color:rgba(251,191,36,0.3);">Executive Leadership</span>
